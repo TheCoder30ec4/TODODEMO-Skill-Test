@@ -29,7 +29,7 @@ jobs:
       # Both languages are interpreted, so CodeQL analyses them in build mode `none` (no build). The
       # `build-mode` input is only accepted with one language per job (a matrix), which would rename
       # the check to `codeql (<lang>)`; the check must stay exactly `codeql`, so the mode stays implicit.
-      - uses: github/codeql-action/init@v4.39.3
+      - uses: github/codeql-action/init@v4.39.5
         with:
           languages: javascript-typescript,actions
-      - uses: github/codeql-action/analyze@v4.39.3
+      - uses: github/codeql-action/analyze@v4.39.5

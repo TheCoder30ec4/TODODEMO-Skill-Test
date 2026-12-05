@@ -37,7 +37,7 @@ jobs:
           # the commit CI validated (workflow_dispatch falls back to the selected ref)
           ref: ${{ github.event.workflow_run.head_sha || github.sha }}
           persist-credentials: false
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 22
       - name: Install Vercel CLI (no token, no install scripts)
